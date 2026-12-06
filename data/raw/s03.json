@@ -1,0 +1,65 @@
+{
+ "input_file": "inputs/in03_product.txt",
+ "input_type": "product",
+ "intent": "정상 입력(제품 소개, 가격·할인으로 끝남)",
+ "job": {
+  "job_id": "47660ee3-380b-45b8-9dee-444e878db503",
+  "start_params": {
+   "target_sec": 35,
+   "script_mode": "rewrite",
+   "hook_intensity": "medium"
+  }
+ },
+ "script": {
+  "id": "560e7ba5-a472-4ab8-a2de-a2321deadc5d",
+  "text_source_id": "49d7752b-88d1-441b-b65d-faa3f2f677c2",
+  "status": "draft",
+  "full_text": "여행 갈 때 전기 포트까지 챙기려니 짐 꾸리기가 번거로워요. 폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어들죠. 물 0.5리터를 끓이는 데 약 4분이 걸리고 용량은 0.6리터입니다. 110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "여행 갈 때 전기 포트까지 챙기려니 짐 꾸리기가 번거로워요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어들죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "물 0.5리터를 끓이는 데 약 4분이 걸리고 용량은 0.6리터입니다.",
+    "estimated_sec": 6.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 23.1,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 113
+  },
+  "start_translate": null
+ },
+ "text_source": {
+  "id": "49d7752b-88d1-441b-b65d-faa3f2f677c2",
+  "body": "[신제품 소개] 접이식 전기 포트 '폴디 0.6'\n\n여행 갈 때 전기 포트 챙기기 번거로우셨죠? 폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어 캐리어 구석에 쏙 들어갑니다.\n용량은 0.6리터로 컵라면 하나와 커피 두 잔을 한 번에 끓일 수 있고, 물 0.5리터를 끓이는 데 약 4분이 걸립니다.\n110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있고, 물이 없으면 자동으로 전원이 꺼지는 빈 가열 방지 기능이 있습니다.\n무게는 520g이고 색상은 아이보리, 차콜 두 가지입니다.\n출시 기념으로 12월 31일까지 정가 49,000원에서 20% 할인한 39,200원에 판매합니다."
+ }
+}

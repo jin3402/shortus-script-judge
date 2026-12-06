@@ -1,0 +1,65 @@
+{
+ "script_id": "s02",
+ "title": "",
+ "source_text": "ㅋㅋ 오늘 회사에서 있었던 일 들어봐\n팀장님이 회의 시작하자마자 \"요즘 애들은 왜 전화를 안 받냐\"고 하시는 거임\n그래서 막내가 \"전화 오면 무슨 일인지 몰라서 무서워요, 카톡으로 먼저 주시면 바로 받아요\" 이랬는데\n팀장님이 한참 생각하더니 다음 주부터 급한 거 아니면 메시지 먼저 보내기로 팀 규칙을 바꿈\n근데 웃긴 건 그다음 날 팀장님이 막내한테 카톡으로 \"지금 전화 가능?\" 보내고 바로 전화하심 ㅋㅋㅋ\n다들 이런 경험 있음? 전화 vs 메시지 너넨 뭐가 편함?",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "community",
+  "intent": "정상 입력(커뮤니티 썰, 반말, 질문으로 끝남)",
+  "requested_target_sec": 35,
+  "narration_sec": 23.57,
+  "shortus_estimated_duration_sec": 29.8,
+  "shortus_section_sec": [
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "회의 시작부터 팀장님은 요즘 애들이 안 받는 전화를 물었어요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "막내는 무슨 일인지 모르는 전화가 무서워 카톡부터 달랬대요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "다음 주부터 급하지 않으면 메시지부터 보내기로 정했습니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 3,
+   "narration": "그다음 날 팀장님은 막내에게 지금 전화 가능하냐고 카톡했죠.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 4,
+   "narration": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "cta"
+  }
+ ]
+}

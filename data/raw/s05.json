@@ -1,0 +1,65 @@
+{
+ "input_file": "inputs/in05_bad_numbers.txt",
+ "input_type": "bad_numbers",
+ "intent": "나쁜 입력(숫자 나열 통계)",
+ "job": {
+  "job_id": "0be54bd2-b361-484f-b536-f1d627318bc5",
+  "start_params": {
+   "target_sec": 35,
+   "script_mode": "rewrite",
+   "hook_intensity": "medium"
+  }
+ },
+ "script": {
+  "id": "d560d955-b514-4ce7-8e8f-d4b98e6135b4",
+  "text_source_id": "a99b3f33-d49d-4f10-a459-54e7a75c3f51",
+  "status": "draft",
+  "full_text": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요. 2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다. 음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠. 모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요.",
+    "estimated_sec": 5.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다.",
+    "estimated_sec": 6.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요.",
+    "estimated_sec": 6.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 24.2,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 112
+  },
+  "start_translate": null
+ },
+ "text_source": {
+  "id": "a99b3f33-d49d-4f10-a459-54e7a75c3f51",
+  "body": "2026년 3분기 국내 온라인 쇼핑 동향\n3분기 온라인 쇼핑 거래액은 62조 4,180억 원으로 전년 동기 대비 7.8% 증가했다. 모바일 거래액은 47조 9,870억 원으로 전체의 76.9%를 차지했다. 상품군별로는 음식서비스가 8조 1,240억 원(+11.2%), 음·식료품이 7조 6,520억 원(+9.4%), 가전·전자·통신기기가 6조 2,330억 원(+3.1%), 의복이 5조 1,090억 원(-2.3%), 화장품이 3조 4,870억 원(+5.6%), 여행 및 교통서비스가 5조 8,410억 원(+14.7%)이었다. 9월 한 달 거래액은 21조 3,560억 원으로 전월 대비 1.9% 늘었고, 해외 직접 구매액은 1조 6,230억 원으로 전년 동기 대비 18.4% 늘었다. 중국으로부터의 직구 비중은 61.2%, 미국은 18.7%, 일본은 6.9%였다."
+ }
+}

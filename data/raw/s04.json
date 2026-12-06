@@ -1,0 +1,58 @@
+{
+ "input_file": "inputs/in04_bad_short.txt",
+ "input_type": "bad_short",
+ "intent": "나쁜 입력(두 문장뿐)",
+ "job": {
+  "job_id": "92e70ee3-91d8-45d8-a9a9-b4f61c5ce029",
+  "start_params": {
+   "target_sec": 35,
+   "script_mode": "rewrite",
+   "hook_intensity": "medium"
+  }
+ },
+ "script": {
+  "id": "188c5cf1-09cf-4318-b2a8-b4137d119ca5",
+  "text_source_id": "4f5f7d96-5889-4349-9e66-51c7ff2305ad",
+  "status": "draft",
+  "full_text": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요. 내일부터 서울 아침 기온이 영하 10도까지 떨어집니다. 외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다.",
+    "estimated_sec": 5.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 16.6,
+  "narration_sec": 13.571428571428571,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 74
+  },
+  "start_translate": null
+ },
+ "text_source": {
+  "id": "4f5f7d96-5889-4349-9e66-51c7ff2305ad",
+  "body": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다. 외출할 때 따뜻하게 입으세요."
+ }
+}

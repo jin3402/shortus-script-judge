@@ -1,0 +1,65 @@
+{
+ "script_id": "s08",
+ "title": "",
+ "source_text": "솔직히 말해서 이 다이어트 방법은 진짜 미쳤다. 나는 그냥 아침에 사과 식초 한 숟가락 먹었을 뿐인데 몸이 완전히 달라진 느낌이다. 붓기도 빠지는 것 같고 피부도 좋아진 것 같다. 주변에서도 얼굴이 좋아졌다고 한다. 과학적으로 어떤지는 모르겠지만 내 몸이 증거다. 다들 꼭 해봤으면 좋겠다. 인생이 바뀔 수도 있다.",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "bad_hype",
+  "intent": "나쁜 입력(근거 없는 건강 효과 후기)",
+  "requested_target_sec": 35,
+  "narration_sec": 22.57,
+  "shortus_estimated_duration_sec": 28.8,
+  "shortus_section_sec": [
+   6.0,
+   5.5,
+   6.0,
+   6.0,
+   5.5
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "글쓴이의 다이어트 방법은 아침 사과 식초 한 숟가락이었어요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "그 뒤 몸이 완전히 달라지고 붓기도 빠지는 느낌이었다죠.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "주변에서도 글쓴이에게 얼굴이 좋아졌다는 말을 해줬습니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 3,
+   "narration": "다만 과학적으로 어떤지는 글쓴이 자신도 모르겠다고 했대요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 4,
+   "narration": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "cta"
+  }
+ ]
+}

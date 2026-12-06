@@ -1,0 +1,72 @@
+{
+ "input_file": "inputs/in08_bad_opinion_hype.txt",
+ "input_type": "bad_hype",
+ "intent": "나쁜 입력(근거 없는 건강 효과 후기)",
+ "job": {
+  "job_id": "e18bc634-8aa3-48c2-963c-74141276fc0d",
+  "start_params": {
+   "target_sec": 35,
+   "script_mode": "rewrite",
+   "hook_intensity": "medium"
+  }
+ },
+ "script": {
+  "id": "58552029-d8f2-49bd-8911-149ec7d9c8a7",
+  "text_source_id": "2d5450f5-01d4-4878-aacb-5b65a1ba6250",
+  "status": "draft",
+  "full_text": "글쓴이의 다이어트 방법은 아침 사과 식초 한 숟가락이었어요. 그 뒤 몸이 완전히 달라지고 붓기도 빠지는 느낌이었다죠. 주변에서도 글쓴이에게 얼굴이 좋아졌다는 말을 해줬습니다. 다만 과학적으로 어떤지는 글쓴이 자신도 모르겠다고 했대요. 그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "글쓴이의 다이어트 방법은 아침 사과 식초 한 숟가락이었어요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "그 뒤 몸이 완전히 달라지고 붓기도 빠지는 느낌이었다죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "주변에서도 글쓴이에게 얼굴이 좋아졌다는 말을 해줬습니다.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "다만 과학적으로 어떤지는 글쓴이 자신도 모르겠다고 했대요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 28.8,
+  "narration_sec": 22.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 126
+  },
+  "start_translate": null
+ },
+ "text_source": {
+  "id": "2d5450f5-01d4-4878-aacb-5b65a1ba6250",
+  "body": "솔직히 말해서 이 다이어트 방법은 진짜 미쳤다. 나는 그냥 아침에 사과 식초 한 숟가락 먹었을 뿐인데 몸이 완전히 달라진 느낌이다. 붓기도 빠지는 것 같고 피부도 좋아진 것 같다. 주변에서도 얼굴이 좋아졌다고 한다. 과학적으로 어떤지는 모르겠지만 내 몸이 증거다. 다들 꼭 해봤으면 좋겠다. 인생이 바뀔 수도 있다."
+ }
+}

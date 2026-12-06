@@ -1,0 +1,27 @@
+[
+  {
+    "script_id": "handmade_01",
+    "verdict": "PASS",
+    "score": 4.25,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 33.9,
+      "scene_count": 7,
+      "syllables": 159
+    },
+    "rule_findings": [
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 3,
+        "evidence": "3, 2, 4"
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  }
+]

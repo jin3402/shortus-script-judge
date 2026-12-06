@@ -1,0 +1,72 @@
+{
+ "input_file": "inputs/in01_blog_cafe.txt",
+ "input_type": "blog",
+ "intent": "s01과 같은 입력 재생성(쇼더스 흔들림 확인)",
+ "job": {
+  "job_id": "d1584898-bb5e-4f1b-8812-a682c2691755",
+  "start_params": {
+   "target_sec": 35,
+   "script_mode": "rewrite",
+   "hook_intensity": "medium"
+  }
+ },
+ "script": {
+  "id": "e2bf2fd7-4e2d-4d21-942a-15cc52d31228",
+  "text_source_id": "a209fcf0-5ce6-44d2-b2fb-e2571f09f90b",
+  "status": "draft",
+  "full_text": "글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요. 하루 평균 손님은 35명인데 월 200만 원씩 적자였죠. 메뉴를 9개로 줄이자 재료 폐기가 절반으로 줄었습니다. 오전 7시에 문을 열자 오전 매출이 전체의 40%가 됐대요. 지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요.",
+    "estimated_sec": 5.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "하루 평균 손님은 35명인데 월 200만 원씩 적자였죠.",
+    "estimated_sec": 5.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "메뉴를 9개로 줄이자 재료 폐기가 절반으로 줄었습니다.",
+    "estimated_sec": 5.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "오전 7시에 문을 열자 오전 매출이 전체의 40%가 됐대요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠.",
+    "estimated_sec": 5.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 27.1,
+  "narration_sec": 22.714285714285715,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 123
+  },
+  "start_translate": null
+ },
+ "text_source": {
+  "id": "a209fcf0-5ce6-44d2-b2fb-e2571f09f90b",
+  "body": "동네 카페 창업 1년 차 회고\n\n작년 11월, 회사를 그만두고 망원동 골목에 12평짜리 카페를 열었다. 초기 비용은 인테리어 4,200만 원, 장비 1,800만 원, 보증금 3,000만 원으로 총 9,000만 원이 들었다.\n처음 석 달은 하루 손님이 평균 35명이었다. 적자가 월 200만 원씩 났다. 버틴 방법은 두 가지였다.\n첫째, 메뉴를 22개에서 9개로 줄였다. 재료 폐기가 절반으로 줄었고, 주문을 받고 음료가 나가기까지 걸리는 시간이 평균 6분에서 3분 30초로 짧아졌다.\n둘째, 오전 7시 오픈을 시작했다. 근처 지하철역으로 출근하는 사람들을 잡으려는 것이었는데, 오전 매출이 전체의 40%를 차지하게 됐다.\n지금은 하루 평균 손님이 110명이고, 지난달 처음으로 월 순이익 380만 원을 냈다.\n창업을 준비하는 사람에게 하고 싶은 말은 하나다. 메뉴는 적을수록 좋다. 손님은 고르는 걸 귀찮아하고, 사장은 재고 때문에 망한다."
+ }
+}

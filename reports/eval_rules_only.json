@@ -1,0 +1,521 @@
+[
+  {
+    "script_id": "s01",
+    "verdict": "REVIEW",
+    "score": 2.0,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 25.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 126
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 25.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 0%)",
+        "scene": null,
+        "evidence": "창업을 준비하는 사람에게 하고 싶은 말은 하나다. 메뉴는 적을수록 좋다."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s02",
+    "verdict": "REVIEW",
+    "score": 2.0,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 25.7,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 125
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 25.7초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 5%)",
+        "scene": null,
+        "evidence": "다들 이런 경험 있음? 전화 vs 메시지 너넨 뭐가 편함?"
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s03",
+    "verdict": "REVIEW",
+    "score": 2.75,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 22.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 114
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 22.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 2,
+        "evidence": "0.5, 4, 0.6"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s04",
+    "verdict": "REVIEW",
+    "score": 4.25,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 14.8,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 3,
+      "syllables": 71
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 14.8초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s05",
+    "verdict": "REVIEW",
+    "score": 2.75,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 22.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 108
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 22.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "2026, 3, 7.8"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s06",
+    "verdict": "HOLD",
+    "score": 1.0,
+    "score_source": "rules_only",
+    "hold_reasons": [
+      "[duration] 예상 길이 52.6초로 목표(30~45초)보다 김"
+    ],
+    "stats": {
+      "estimated_sec": 52.6,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 260
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "block",
+        "message": "예상 길이 52.6초로 목표(30~45초)보다 김",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 인사·예고형이라 시청자를 붙잡는 내용이 아님",
+        "scene": 0,
+        "evidence": "오늘 꼭 알아야 할 핵심 뉴스 다섯 가지를 빠르게 정리해 드립니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 42음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "10, 7, 80"
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 47음절로 길어 듣기 어려움",
+        "scene": 2,
+        "evidence": "한 연구팀은 고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 51음절로 길어 듣기 어려움",
+        "scene": 3,
+        "evidence": "겨울철 호흡기 건강을 위해서는 실내 습도를 40에서 60퍼센트 사이로 유지하는 것이 좋다고 전문가들은 조언합니다."
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 14.9초로 길어 화면이 오래 멈춤",
+        "scene": 1,
+        "evidence": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다. 또한 이번 "
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 17.2초로 길어 화면이 오래 멈춤",
+        "scene": 2,
+        "evidence": "한 프로야구 구단은 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다. 한 연구팀은 고양이가"
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 10.3초로 길어 화면이 오래 멈춤",
+        "scene": 3,
+        "evidence": "겨울철 호흡기 건강을 위해서는 실내 습도를 40에서 60퍼센트 사이로 유지하는 것이 좋다고 전문가들은 조언합"
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s07",
+    "verdict": "REVIEW",
+    "score": 3.5,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 21.3,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 102
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 21.3초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s08",
+    "verdict": "REVIEW",
+    "score": 2.75,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 24.6,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 121
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 24.6초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s09",
+    "verdict": "REVIEW",
+    "score": 1.0,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 40.0,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 196
+    },
+    "rule_findings": [
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 약 7.6초로 길어 3초 안에 요점이 안 나옴",
+        "scene": 0,
+        "evidence": "구글이 AI를 활용해 더 뛰어난 AI를 개발하는 기술을 도입했는데 그 결과가 놀라웠어요."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 48음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "지난 18일 공개한 제미나이 4 네온이 코딩 에이전트 지수에서 58.6점으로 출시 당시 1위를 차지했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 4개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "18, 4, 58.6, 1"
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 42음절로 길어 듣기 어려움",
+        "scene": 2,
+        "evidence": "구글은 재귀적 자기개선 기술을 통해 AI가 연구자의 실험과 분석 업무 일부를 대신 수행하게 했습니다."
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "제미나이는 이제 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "제미나이는 이제 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s10",
+    "verdict": "REVIEW",
+    "score": 1.25,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 36.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 192
+    },
+    "rule_findings": [
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 약 6.7초로 길어 3초 안에 요점이 안 나옴",
+        "scene": 0,
+        "evidence": "1세대 1주택자의 종합부동산세 공제 혜택이 실거주 여부에 따라 달라지게 됐어요."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 48음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "30, 12, 14"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "가상자산 과세는 2029년 말까지 2년 유예하기로 결정됐습니다."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "가상자산 과세는 2029년 말까지 2년 유예하기로 결정됐습니다."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  },
+  {
+    "script_id": "s11",
+    "verdict": "REVIEW",
+    "score": 2.0,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 24.7,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 124
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 24.7초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 0%)",
+        "scene": null,
+        "evidence": "창업을 준비하는 사람에게 하고 싶은 말은 하나다. 메뉴는 적을수록 좋다."
+      }
+    ],
+    "llm": {
+      "available": false,
+      "reason": "--no-llm"
+    }
+  }
+]

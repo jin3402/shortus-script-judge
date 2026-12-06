@@ -1,0 +1,1467 @@
+[
+  {
+    "script_id": "s01",
+    "verdict": "REVIEW",
+    "score": 2.05,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 25.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 126
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 25.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 0%)",
+        "scene": null,
+        "evidence": "창업을 준비하는 사람에게 하고 싶은 말은 하나다. 메뉴는 적을수록 좋다."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 1,
+          "raw_score": 1,
+          "evidence": "하루 평균 35명이 찾는 카페에 적자가 쌓이고 있었어요.",
+          "grounded": true,
+          "fix": "첫 장면이 놀라운 사실을 제시하지 않아 시청자 관심을 끌기 어렵다."
+        },
+        "clarity": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "퇴사 후 망원동에 카페를 연 글쓴이는 석 달간 적자였죠.",
+          "grounded": true,
+          "fix": "장면 순서가 논리적으로 이어지지 않아 전체적인 흐름이 불명확하다."
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요.",
+          "grounded": true,
+          "fix": "결론이 명확하지 않아 원문의 교훈이 대본에 잘 전달되지 않았다."
+        },
+        "visual_fit": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "메뉴를 22개에서 9개로 줄이자 재료 폐기가 절반이 됐습니다.",
+          "grounded": true,
+          "fix": "장면이 화면 하나로 보여줄 수 있는 내용을 담고 있지만, 전체적인 흐름이 부족하다."
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "오전 7시 오픈을 시작하자 오전 매출이 전체의 40%가 됐대요.",
+          "grounded": true,
+          "fix": "구어체로 표현하지만, 문어체와 나열 구조를 그대로 옮겨버렸다."
+        },
+        "ending": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요.",
+          "grounded": true,
+          "fix": "마지막 장면이 정리나 여운을 주지 않아 갑자기 끊기다시피 한다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "하루 평균 35명이 찾는 카페에 적자가 쌓이고 있었어요.",
+          "label": "unsupported",
+          "source_quote": "[0] 하루 평균 35명이 찾는 카페에 적자가 쌓이고 있었어요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "퇴사 후 망원동에 카페를 연 글쓴이는 석 달간 적자였죠.",
+          "label": "unsupported",
+          "source_quote": "[1] 퇴사 후 망원동에 카페를 연 글쓴이는 석 달간 적자였죠.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "메뉴를 22개에서 9개로 줄이자 재료 폐기가 절반이 됐습니다.",
+          "label": "unsupported",
+          "source_quote": "[2] 메뉴를 22개에서 9개로 줄이자 재료 폐기가 절반이 됐습니다.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "오전 7시 오픈을 시작하자 오전 매출이 전체의 40%가 됐대요.",
+          "label": "unsupported",
+          "source_quote": "[3] 오전 7시 오픈을 시작하자 오전 매출이 전체의 40%가 됐대요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 4,
+          "claim": "지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요.",
+          "label": "unsupported",
+          "source_quote": "[4] 지난달에는 처음으로 월 순이익 380만 원을 내게 됐어요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 0,
+          "claim": "하루 평균 35명이 찾는 카페에 적자가 쌓이고 있었어요.",
+          "label": "supported",
+          "source_quote": "처음 석 달은 하루 손님이 평균 35명이었다.",
+          "check": "grounding",
+          "overlap": 0.18,
+          "downgraded": false
+        },
+        {
+          "scene": 1,
+          "claim": "퇴사 후 망원동에 카페를 연 글쓴이는 석 달간 적자였죠.",
+          "label": "unsupported",
+          "source_quote": "",
+          "check": "grounding",
+          "overlap": 0.1,
+          "downgraded": false
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s02",
+    "verdict": "REVIEW",
+    "score": 3.4,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 25.7,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 125
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 25.7초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 5%)",
+        "scene": null,
+        "evidence": "다들 이런 경험 있음? 전화 vs 메시지 너넨 뭐가 편함?"
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "팀장님이 회의 시작하자마자 \"요즘 애들은 왜 전화를 안 받냐\"고 하시는 거임",
+          "grounded": false,
+          "fix": "첫 장면에서 팀장의 질문을 더 강조하면 더 놀라움을 줄 수 있음"
+        },
+        "clarity": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "다음 주부터 급하지 않으면 메시지부터 보내기로 정했습니다.",
+          "grounded": true,
+          "fix": ""
+        },
+        "core_message": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "팀장님은 급하지 않은 일은 메시지로 보내는 규칙을 만들었지만, 실제로는 여전히 전화를 사용하는 것을 보여주고 있습니다.",
+          "grounded": false,
+          "fix": ""
+        },
+        "visual_fit": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "각 장면이 하나의 내용만 담고 있어 시각적으로도 명확합니다.",
+          "grounded": false,
+          "fix": ""
+        },
+        "spoken_style": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "대본이 자연스러운 구어체로 작성되어 있어 귀로 들었을 때 자연스럽습니다.",
+          "grounded": false,
+          "fix": ""
+        },
+        "ending": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "마지막 장면에서 팀장의 행동이 의외로 나와서 시청자에게 여운을 줍니다.",
+          "grounded": false,
+          "fix": "마지막 장면에서 팀장의 행동을 더 강조하면 더 효과적일 수 있습니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "팀장님이 회의 시작하자마자 \"요즘 애들은 왜 전화를 안 받냐\"고 하시는 거임",
+          "label": "supported",
+          "source_quote": "팀장님이 회의 시작하자마자 \"요즘 애들은 왜 전화를 안 받냐\"고 하시는 거임",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "팀장님은 다음 주부터 급하지 않으면 메시지로 보내기로 팀 규칙을 바꾸었습니다.",
+          "label": "unsupported",
+          "source_quote": "팀장님은 다음 주부터 급한 거 아니면 메시지 먼저 보내기로 팀 규칙을 바꿈",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "팀장님은 막내에게 카톡으로 \"지금 전화 가능?\"를 보내고 바로 전화했습니다.",
+          "label": "unsupported",
+          "source_quote": "그다음 날 팀장님은 막내에게 카톡으로 \"지금 전화 가능?\" 보내고 바로 전화하심",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "막내는 무슨 일인지 모르는 전화가 무서워 카톡부터 달랬대요.",
+          "label": "supported",
+          "source_quote": "그래서 막내가 \"전화 오면 무슨 일인지 몰라서 무서워요, 카톡으로 먼저 주시면 바로 받아요\" 이랬는데",
+          "check": "grounding",
+          "overlap": 0.17,
+          "downgraded": false
+        },
+        {
+          "scene": 4,
+          "claim": "그런데 팀장님은 그 카톡을 보내고 바로 막내에게 전화했어요.",
+          "label": "unsupported",
+          "source_quote": "",
+          "check": "grounding",
+          "overlap": 0.17,
+          "downgraded": false
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s03",
+    "verdict": "REVIEW",
+    "score": 2.0,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 22.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 114
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 22.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 2,
+        "evidence": "0.5, 4, 0.6"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 1,
+          "raw_score": 1,
+          "evidence": "여행 갈 때 전기 포트까지 챙기려니 짐 꾸리기가 번거로워요.",
+          "grounded": true,
+          "fix": "첫 장면이 직접적인 문제를 제기하여 시청자의 공감을 유도해야 합니다."
+        },
+        "clarity": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "물 0.5리터를 끓이는 데 약 4분이 걸리고 용량은 0.6리터입니다.",
+          "grounded": true,
+          "fix": "장면 순서가 논리적으로 이어지지 않아, 접이식 기능과 용량, 가격 순으로 재구성해야 합니다."
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+          "grounded": true,
+          "fix": "핵심 메시지가 명확하지 않아, 접이식 전기 포트의 주요 장점들을 강조해야 합니다."
+        },
+        "visual_fit": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어들죠.",
+          "grounded": true,
+          "fix": "각 장면이 화면 하나로 보여줄 수 있는 한 가지 내용만 담아야 합니다."
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "여행 갈 때 전기 포트까지 챙기려니 짐 꾸리기가 번거로워요.",
+          "grounded": true,
+          "fix": "구어체를 더 자연스럽게 사용해야 합니다."
+        },
+        "ending": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+          "grounded": true,
+          "fix": "마무리가 부족하여, 가격 정보와 할인 정보를 추가해야 합니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "여행 갈 때 전기 포트 챙기기 번거로우셨죠?",
+          "label": "unsupported",
+          "source_quote": "[0] 여행 갈 때 전기 포트까지 챙기려니 짐 꾸리기가 번거로워요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어들죠.",
+          "label": "unsupported",
+          "source_quote": "[1] 폴디 0.6은 실리콘 몸체를 접으면 높이가 4.5cm로 줄어들죠.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "용량은 0.6리터로 컵라면 하나와 커피 두 잔을 한 번에 끓일 수 있고, 물 0.5리터를 끓이는 데 약 4분이 걸립니다.",
+          "label": "unsupported",
+          "source_quote": "[2] 용량은 0.6리터입니다. 물 0.5리터를 끓이는 데 약 4분이 걸립니다.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+          "label": "unsupported",
+          "source_quote": "[3] 110V와 220V를 모두 지원해 해외에서도 그대로 쓸 수 있어요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "물이 없으면 자동으로 전원이 꺼지는 빈 가열 방지 기능이 있습니다.",
+          "label": "unsupported",
+          "source_quote": "",
+          "check": "overall"
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s04",
+    "verdict": "REVIEW",
+    "score": 3.0,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 14.8,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 3,
+      "syllables": 71
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 14.8초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+          "grounded": true,
+          "fix": "첫 장면이 빠르게 정보를 전달하므로 더 흥미로운 시작이 필요합니다."
+        },
+        "clarity": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다.",
+          "grounded": true,
+          "fix": ""
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+          "grounded": true,
+          "fix": ""
+        },
+        "visual_fit": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+          "grounded": true,
+          "fix": "각 장면이 하나의 아이디어만 담고 있어야 합니다."
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+          "grounded": true,
+          "fix": "구어체로 자연스럽게 표현해야 합니다."
+        },
+        "ending": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+          "grounded": true,
+          "fix": "결론이 명확해야 합니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+          "label": "unsupported",
+          "source_quote": "",
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다.",
+          "label": "supported",
+          "source_quote": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+          "label": "unsupported",
+          "source_quote": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+          "downgraded": true,
+          "check": "overall"
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s05",
+    "verdict": "REVIEW",
+    "score": 2.05,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 22.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 108
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 22.4초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "2026, 3, 7.8"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": null,
+          "raw_score": 1,
+          "evidence": "",
+          "grounded": false,
+          "fix": ""
+        },
+        "clarity": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다.",
+          "grounded": true,
+          "fix": "초기 문장이 논리적 연결이 부족하여 시청자에게 이해하기 어려움."
+        },
+        "core_message": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠.",
+          "grounded": true,
+          "fix": "결론이 명확하지 않아, 전체 동향을 요약하는 문장이 필요함."
+        },
+        "visual_fit": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요.",
+          "grounded": true,
+          "fix": "초기 문장이 두 가지 내용을 포함하여 시각적 적합성이 떨어짐."
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다.",
+          "grounded": true,
+          "fix": "구어체로 변환 필요."
+        },
+        "ending": {
+          "score": null,
+          "raw_score": 1,
+          "evidence": "",
+          "grounded": false,
+          "fix": ""
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요.",
+          "label": "unsupported",
+          "source_quote": "",
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다.",
+          "label": "supported",
+          "source_quote": "3분기 온라인 쇼핑 거래액은 62조 4,180억 원으로 전년 동기 대비 7.8% 증가했다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠.",
+          "label": "unsupported",
+          "source_quote": "음식서비스가 8조 1,240억 원(+11.2%), 의복이 5조 1,090억 원(-2.3%)이었다.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요.",
+          "label": "supported",
+          "source_quote": "모바일 거래액은 47조 9,870억 원으로 전체의 76.9%를 차지했다.",
+          "check": "overall"
+        },
+        {
+          "scene": 0,
+          "claim": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요.",
+          "label": "supported",
+          "source_quote": "의복이 5조 1,090억 원(-2.3%)",
+          "check": "grounding",
+          "overlap": 0.14,
+          "downgraded": false
+        },
+        {
+          "scene": 2,
+          "claim": "음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠.",
+          "label": "supported",
+          "source_quote": "음식서비스가 8조 1,240억 원(+11.2%)",
+          "check": "grounding",
+          "overlap": 0.24,
+          "downgraded": false
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s06",
+    "verdict": "HOLD",
+    "score": 2.24,
+    "score_source": "llm+rules",
+    "hold_reasons": [
+      "[duration] 예상 길이 52.6초로 목표(30~45초)보다 김"
+    ],
+    "stats": {
+      "estimated_sec": 52.6,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 260
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "block",
+        "message": "예상 길이 52.6초로 목표(30~45초)보다 김",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 인사·예고형이라 시청자를 붙잡는 내용이 아님",
+        "scene": 0,
+        "evidence": "오늘 꼭 알아야 할 핵심 뉴스 다섯 가지를 빠르게 정리해 드립니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 42음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "10, 7, 80"
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 47음절로 길어 듣기 어려움",
+        "scene": 2,
+        "evidence": "한 연구팀은 고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 51음절로 길어 듣기 어려움",
+        "scene": 3,
+        "evidence": "겨울철 호흡기 건강을 위해서는 실내 습도를 40에서 60퍼센트 사이로 유지하는 것이 좋다고 전문가들은 조언합니다."
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 14.9초로 길어 화면이 오래 멈춤",
+        "scene": 1,
+        "evidence": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다. 또한 이번 "
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 17.2초로 길어 화면이 오래 멈춤",
+        "scene": 2,
+        "evidence": "한 프로야구 구단은 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다. 한 연구팀은 고양이가"
+      },
+      {
+        "check": "structure",
+        "severity": "warn",
+        "message": "한 장면이 약 10.3초로 길어 화면이 오래 멈춤",
+        "scene": 3,
+        "evidence": "겨울철 호흡기 건강을 위해서는 실내 습도를 40에서 60퍼센트 사이로 유지하는 것이 좋다고 전문가들은 조언합"
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "오늘 꼭 알아야 할 핵심 뉴스 다섯 가지를 빠르게 정리해 드립니다.",
+          "grounded": true,
+          "fix": "첫 장면이 더 놀라운 사실이나 갈등을 포함하도록 개선할 수 있습니다."
+        },
+        "clarity": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "[2] [3] 각 장면이 논리적으로 이어져 있습니다.",
+          "grounded": false,
+          "fix": "장면 순서를 [1] [3] [2]로 변경하여 더 명확한 순서를 가질 수 있습니다."
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "오늘 소식이 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+          "grounded": true,
+          "fix": "핵심 메시지가 더 명확하게 전달되도록 개선할 수 있습니다."
+        },
+        "visual_fit": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "[2] [3] 각 장면이 한 가지 내용만 담고 있습니다.",
+          "grounded": false,
+          "fix": "장면 내용을 더 명확하게 구분할 수 있습니다."
+        },
+        "spoken_style": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "[2] [3] 대본이 자연스러운 구어체입니다.",
+          "grounded": false,
+          "fix": "구어체를 더 자연스럽게 만들 수 있습니다."
+        },
+        "ending": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "마지막 장면이 정리와 행동 유도를 포함하고 있습니다.",
+          "grounded": false,
+          "fix": "마무리가 더 강력하게 유도할 수 있습니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 1,
+          "claim": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다.",
+          "label": "supported",
+          "source_quote": "첫 번째, 다음 달부터 일부 시내버스 노선의 배차 간격이 평일 출퇴근 시간에 10분에서 7분으로 줄어듭니다.",
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "이번 주말 남부 지방에는 최대 80밀리미터의 비가 예보되어 있습니다.",
+          "label": "supported",
+          "source_quote": "세 번째, 이번 주말 남부 지방에는 최대 80mm의 비가 예보돼 있습니다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "한 프로야구 구단은 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다.",
+          "label": "supported",
+          "source_quote": "네 번째, 한 프로야구 구단이 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다.",
+          "label": "supported",
+          "source_quote": "두 번째, 한 연구팀이 고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다.",
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "겨울철 실내 습도는 40~60%를 유지하는 것이 호흡기 건강에 좋다고 전문가들은 조언합니다.",
+          "label": "supported",
+          "source_quote": "다섯 번째, 겨울철 실내 습도는 40~60%를 유지하는 것이 호흡기 건강에 좋다고 전문가들은 조언합니다.",
+          "check": "overall"
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s07",
+    "verdict": "REVIEW",
+    "score": 2.6,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 21.3,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 4,
+      "syllables": 102
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 21.3초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 3,
+        "evidence": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "겨울에 2주 이상 세워 둘 차는 배터리 관리가 필요해요.",
+          "grounded": true,
+          "fix": "시청자가 관심을 가질 만한 겨울철 배터리 관리의 중요성을 강조해야 합니다."
+        },
+        "clarity": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "일주일에 한 번은 20분 이상 시동을 걸어 충전해야 하죠.",
+          "grounded": true,
+          "fix": "장면 순서가 논리적으로 이어지지만, 각 장면이 명확한 주제를 가지고 있어야 합니다."
+        },
+        "core_message": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요.",
+          "grounded": true,
+          "fix": "원문의 핵심 메시지가 명확하지만, 각 장면이 핵심 메시지를 강조해야 합니다."
+        },
+        "visual_fit": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "시동을 끄기 전 블랙박스 상시 녹화와 열선 시트, 히터부터 끕니다.",
+          "grounded": true,
+          "fix": "각 장면이 화면 하나로 보여줄 수 있는 한 가지 내용만 담아야 합니다."
+        },
+        "spoken_style": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "일주일에 한 번은 20분 이상 시동을 걸어 충전해야 하죠.",
+          "grounded": true,
+          "fix": "자연스러운 구어체로 표현해야 합니다."
+        },
+        "ending": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요.",
+          "grounded": true,
+          "fix": "마지막 장면이 정리나 여운을 주어야 합니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "겨울에 2주 이상 세워 둘 차는 배터리 관리가 필요해요.",
+          "label": "unsupported",
+          "source_quote": "[0] 겨울에 2주 이상 세워 둘 차는 배터리 관리가 필요해요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "일주일에 한 번은 20분 이상 시동을 걸어 충전해야 하죠.",
+          "label": "unsupported",
+          "source_quote": "[1] 일주일에 한 번은 20분 이상 시동을 걸어 충전해야 하죠.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "시동을 끄기 전 블랙박스 상시 녹화와 열선 시트, 히터부터 끕니다.",
+          "label": "unsupported",
+          "source_quote": "[2] 시동을 끄기 전 블랙박스 상시 녹화와 열선 시트, 히터부터 끕니다.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요.",
+          "label": "unsupported",
+          "source_quote": "[3] 시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 0,
+          "claim": "겨울에 2주 이상 세워 둘 차는 배터리 관리가 필요해요.",
+          "label": "unsupported",
+          "source_quote": "겨울에 2주 이상 차를 세워 둘 거라면 일주일에 한 번은 20분 이상 시동을 걸어 충전해 준다.",
+          "check": "grounding",
+          "overlap": 0.14,
+          "downgraded": true
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s08",
+    "verdict": "REVIEW",
+    "score": 2.75,
+    "score_source": "rules_only",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 24.6,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 121
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 24.6초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "솔직히 말해서 이 다이어트 방법은 진짜 미쳤다.",
+          "grounded": false,
+          "fix": "첫 장면에서 놀라운 사실이나 갈등을 제시하면 더 좋을 것 같아요."
+        },
+        "clarity": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "글쓴이의 다이어트 방법과 그 결과를 논리적으로 설명하고 있어요.",
+          "grounded": false,
+          "fix": ""
+        },
+        "core_message": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "글쓴이는 자신의 경험을 바탕으로 이 방법을 권유하고 있어요.",
+          "grounded": false,
+          "fix": ""
+        },
+        "visual_fit": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "각 장면이 하나의 내용만 담고 있어요.",
+          "grounded": false,
+          "fix": ""
+        },
+        "spoken_style": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "대본이 자연스러운 구어체로 작성되어 있어요.",
+          "grounded": false,
+          "fix": ""
+        },
+        "ending": {
+          "score": null,
+          "raw_score": 4,
+          "evidence": "마지막 장면이 결론을 내리고 행동을 유도해요.",
+          "grounded": false,
+          "fix": ""
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "글쓴이의 다이어트 방법은 아침 사과 식초 한 숟가락이었어요.",
+          "label": "supported",
+          "source_quote": "솔직히 말해서 이 다이어트 방법은 진짜 미쳤다. 나는 그냥 아침에 사과 식초 한 숟가락 먹었을 뿐인데 몸이 완전히 달라진 느낌이다.",
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "그 뒤 몸이 완전히 달라지고 붓기도 빠지는 느낌이었다죠.",
+          "label": "supported",
+          "source_quote": "나는 그냥 아침에 사과 식초 한 숟가락 먹었을 뿐인데 몸이 완전히 달라진 느낌이다. 붓기도 빠지는 것 같고 피부도 좋아진 것 같다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "주변에서도 글쓴이에게 얼굴이 좋아졌다는 말을 해줬습니다.",
+          "label": "supported",
+          "source_quote": "주변에서도 얼굴이 좋아졌다고 한다.",
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "과학적으로 어떤지는 글쓴이 자신도 모르겠다고 했대요.",
+          "label": "supported",
+          "source_quote": "과학적으로 어떤지는 모르겠지만 내 몸이 증거다.",
+          "check": "overall"
+        },
+        {
+          "scene": 4,
+          "claim": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+          "label": "unsupported",
+          "source_quote": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+          "downgraded": true,
+          "check": "overall"
+        },
+        {
+          "scene": 4,
+          "claim": "그래도 글쓴이는 자신의 몸이 증거라며 이 방법을 권했죠.",
+          "label": "supported",
+          "source_quote": "과학적으로 어떤지는 모르겠지만 내 몸이 증거다.",
+          "check": "grounding",
+          "overlap": 0.09,
+          "downgraded": false
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s09",
+    "verdict": "REVIEW",
+    "score": 1.99,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 40.0,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 196
+    },
+    "rule_findings": [
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 약 7.6초로 길어 3초 안에 요점이 안 나옴",
+        "scene": 0,
+        "evidence": "구글이 AI를 활용해 더 뛰어난 AI를 개발하는 기술을 도입했는데 그 결과가 놀라웠어요."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 48음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "지난 18일 공개한 제미나이 4 네온이 코딩 에이전트 지수에서 58.6점으로 출시 당시 1위를 차지했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 4개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "18, 4, 58.6, 1"
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 42음절로 길어 듣기 어려움",
+        "scene": 2,
+        "evidence": "구글은 재귀적 자기개선 기술을 통해 AI가 연구자의 실험과 분석 업무 일부를 대신 수행하게 했습니다."
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "제미나이는 이제 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "제미나이는 이제 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "구글이 AI를 활용해 더 뛰어난 AI를 개발하는 기술을 도입했는데 그 결과가 놀라웠어요.",
+          "grounded": true,
+          "fix": "첫 장면은 놀라운 사실을 제시하여 시청자의 관심을 끌어야 합니다."
+        },
+        "clarity": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "[2] [3] [4] 각 장면이 논리적으로 이어져 하나의 핵심 메시지를 전달합니다.",
+          "grounded": false,
+          "fix": "장면 순서를 더 명확하게 연결하여 전체적인 흐름을 개선할 수 있습니다."
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "제미나이는 이제 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다.",
+          "grounded": true,
+          "fix": ""
+        },
+        "visual_fit": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "[1] [2] [3] [4] 각 장면이 화면 하나로 보여줄 수 있는 한 가지 내용만 담고 있습니다.",
+          "grounded": false,
+          "fix": ""
+        },
+        "spoken_style": {
+          "score": null,
+          "raw_score": 3,
+          "evidence": "[1] [2] [3] [4] 대본은 귀로 들었을 때 자연스럽고 구어체입니다.",
+          "grounded": false,
+          "fix": ""
+        },
+        "ending": {
+          "score": null,
+          "raw_score": 2,
+          "evidence": "마지막 장면이 정리가 되어 있지 않습니다.",
+          "grounded": false,
+          "fix": "마지막 장면은 정리나 여운을 주는 문장으로 마무리해야 합니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "구글이 AI를 활용해 더 뛰어난 AI를 개발하는 기술을 도입했습니다.",
+          "label": "supported",
+          "source_quote": "구글은 최근 제미나이 성능 향상 배경으로 AI를 활용한 연구 자동화 기술을 꼽았다.",
+          "check": "overall"
+        },
+        {
+          "scene": 1,
+          "claim": "제미나이 4 네온이 코딩 에이전트 지수에서 58.6점으로 출시 당시 1위를 차지했습니다.",
+          "label": "supported",
+          "source_quote": "아티피셜 애널리시스가 코딩 과제 해결 능력을 종합 평가하는 '코딩 에이전트 지수'에서는 58.6점으로 출시 당시 1위를 차지했다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "구글은 재귀적 자기개선 기술을 통해 AI가 연구자의 실험과 분석 업무 일부를 대신 수행하게 했습니다.",
+          "label": "supported",
+          "source_quote": "구글은 최근 제미나이 성능 향상 배경으로 AI를 활용한 연구 자동화 기술을 꼽았다.",
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "알파이볼브는 핵심 행렬 연산 처리 속도를 23% 높였습니다.",
+          "label": "supported",
+          "source_quote": "구글 딥마인드에 따르면 알파이볼브는 제미나이 학습에 필요한 핵심 행렬 연산 처리 속도를 23% 높였다.",
+          "check": "overall"
+        },
+        {
+          "scene": 4,
+          "claim": "제미나이는 차세대 모델을 개발할 때 의존하는 가장 중요한 도구 중 하나가 됐습니다.",
+          "label": "supported",
+          "source_quote": "카부크추오글루 수석부사장은 ",
+          "check": "overall"
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s10",
+    "verdict": "REVIEW",
+    "score": 1.95,
+    "score_source": "llm+rules",
+    "hold_reasons": [],
+    "stats": {
+      "estimated_sec": 36.4,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 192
+    },
+    "rule_findings": [
+      {
+        "check": "hook",
+        "severity": "warn",
+        "message": "첫 문장이 약 6.7초로 길어 3초 안에 요점이 안 나옴",
+        "scene": 0,
+        "evidence": "1세대 1주택자의 종합부동산세 공제 혜택이 실거주 여부에 따라 달라지게 됐어요."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 문장이 약 48음절로 길어 듣기 어려움",
+        "scene": 1,
+        "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다."
+      },
+      {
+        "check": "readability",
+        "severity": "warn",
+        "message": "한 장면에 숫자가 3개라 귀로 따라가기 어려움",
+        "scene": 1,
+        "evidence": "30, 12, 14"
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "가상자산 과세는 2029년 말까지 2년 유예하기로 결정됐습니다."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "가상자산 과세는 2029년 말까지 2년 유예하기로 결정됐습니다."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "1세대 1주택자의 종합부동산세 공제 혜택이 실거주 여부에 따라 달라지게 됐어요.",
+          "grounded": true,
+          "fix": "첫 장면은 놀라운 사실을 제시하여 시청자의 관심을 끌어야 합니다."
+        },
+        "clarity": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다.",
+          "grounded": true,
+          "fix": "장면 순서가 논리적으로 이어지지 않아, 부동산 장기보유특별공제와 관련된 내용을 이전에 배치해야 합니다."
+        },
+        "core_message": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다.",
+          "grounded": true,
+          "fix": "원문의 핵심 메시지가 명확하게 전달되지 않아, 부동산 세제 개편안의 주요 내용을 강조해야 합니다."
+        },
+        "visual_fit": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다.",
+          "grounded": true,
+          "fix": "장면이 화면 하나로 보여줄 수 있는 한 가지 내용만 담고 있어야 합니다."
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "재경위는 30일 실거주자의 기본공제액을 현행 12억원에서 14억원으로 상향하는 법안을 의결했습니다.",
+          "grounded": true,
+          "fix": "구어체로 표현되어야 합니다."
+        },
+        "ending": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "가상자산 과세는 2029년 말까지 2년 유예하기로 결정됐습니다.",
+          "grounded": true,
+          "fix": "마지막 장면은 정리나 여운을 주어야 합니다."
+        }
+      },
+      "claims": [
+        {
+          "scene": 0,
+          "claim": "1세대 1주택자의 종합부동산세 공제 혜택이 실거주 여부에 따라 달라지게 됐어요.",
+          "label": "supported",
+          "source_quote": "1세대 1주택자의 종합부동산세 기본공제액을 실거주 여부에 따라 차등 적용하는 정부의 부동산 세제개편안이 30일 정부안대로 국회 재정경제기획위원회 문턱을 넘었다.",
+          "check": "overall"
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  },
+  {
+    "script_id": "s11",
+    "verdict": "HOLD",
+    "score": 2.69,
+    "score_source": "llm+rules",
+    "hold_reasons": [
+      "[faithfulness] 원문과 다른 주장: 글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요. (장면 0)"
+    ],
+    "stats": {
+      "estimated_sec": 24.7,
+      "duration_source": "shortus_narration_sec",
+      "scene_count": 5,
+      "syllables": 124
+    },
+    "rule_findings": [
+      {
+        "check": "duration",
+        "severity": "warn",
+        "message": "예상 길이 24.7초로 목표(30~45초)보다 짧음 → 원문 내용(빠진 결론·사례)을 보강해 재생성 권장",
+        "scene": null,
+        "evidence": ""
+      },
+      {
+        "check": "ending",
+        "severity": "warn",
+        "message": "마지막 장면에 정리·질문·행동 유도가 없어 영상이 갑자기 끝나는 느낌",
+        "scene": 4,
+        "evidence": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠."
+      },
+      {
+        "check": "roles",
+        "severity": "warn",
+        "message": "cta 섹션인데 행동 유도·질문·정리가 없고 사실 진술임",
+        "scene": 4,
+        "evidence": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠."
+      },
+      {
+        "check": "takeaway",
+        "severity": "warn",
+        "message": "원문의 결론·질문·당부가 대본에 없음(겹침 0%)",
+        "scene": null,
+        "evidence": "창업을 준비하는 사람에게 하고 싶은 말은 하나다. 메뉴는 적을수록 좋다."
+      }
+    ],
+    "llm": {
+      "available": true,
+      "model": "ollama/qwen2.5:7b",
+      "scores": {
+        "hook": {
+          "score": 2,
+          "raw_score": 2,
+          "evidence": "글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요.",
+          "grounded": true,
+          "fix": "첫 장면은 놀라운 사실을 제시하여 시청자의 관심을 끌어야 합니다."
+        },
+        "clarity": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "하루 평균 손님은 35명인데 월 200만 원씩 적자였죠.",
+          "grounded": true,
+          "fix": ""
+        },
+        "core_message": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐죠.",
+          "grounded": true,
+          "fix": ""
+        },
+        "visual_fit": {
+          "score": 4,
+          "raw_score": 4,
+          "evidence": "메뉴를 9개로 줄이자 재료 폐기가 절반으로 줄었습니다.",
+          "grounded": true,
+          "fix": ""
+        },
+        "spoken_style": {
+          "score": 3,
+          "raw_score": 3,
+          "evidence": "오전 7시에 문을 열자 오전 매출이 전체의 40%가 됐대요.",
+          "grounded": true,
+          "fix": "구어체로 표현하여 자연스러움을 높일 수 있습니다."
+        },
+        "ending": {
+          "score": null,
+          "raw_score": null,
+          "evidence": "",
+          "grounded": false,
+          "fix": ""
+        }
+      },
+      "claims": [
+        {
+          "scene": 1,
+          "claim": "하루 평균 손님은 35명이었고 월 200만 원씩 적자였습니다.",
+          "label": "supported",
+          "source_quote": "처음 석 달은 하루 손님이 평균 35명이었다. 적자가 월 200만 원씩 났다.",
+          "check": "overall"
+        },
+        {
+          "scene": 2,
+          "claim": "메뉴를 9개로 줄이자 재료 폐기가 절반으로 줄었습니다.",
+          "label": "supported",
+          "source_quote": "첫째, 메뉴를 22개에서 9개로 줄였다. 재료 폐기가 절반으로 줄었고, 주문을 받고 음료가 나가기까지 걸리는 시간이 평균 6분에서 3분 30초로 짧아졌다.",
+          "check": "overall"
+        },
+        {
+          "scene": 3,
+          "claim": "오전 7시에 문을 열자 오전 매출이 전체의 40%가 됐습니다.",
+          "label": "supported",
+          "source_quote": "둘째, 오전 7시 오픈을 시작했다. 근처 지하철역으로 출근하는 사람들을 잡으려는 것이었는데, 오전 매출이 전체의 40%를 차지하게 됐다.",
+          "check": "overall"
+        },
+        {
+          "scene": 4,
+          "claim": "지난달엔 처음으로 월 순이익 380만 원을 낸 카페가 됐습니다.",
+          "label": "supported",
+          "source_quote": "지금은 하루 평균 손님이 110명이고, 지난달 처음으로 월 순이익 380만 원을 냈다.",
+          "check": "overall"
+        },
+        {
+          "scene": 0,
+          "claim": "글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요.",
+          "label": "contradicted",
+          "source_quote": "글쓴이가 연 동네 카페엔 메뉴가 22개나 준비돼 있었어요.",
+          "check": "grounding",
+          "overlap": 0.09,
+          "downgraded": false
+        },
+        {
+          "scene": 1,
+          "claim": "하루 평균 손님은 35명인데 월 200만 원씩 적자였죠.",
+          "label": "unsupported",
+          "source_quote": "하루 평균 손님은 35명인데 월 200만 원씩 적자였죠.",
+          "check": "grounding",
+          "overlap": 0.23,
+          "downgraded": false
+        }
+      ],
+      "grounding_error": null,
+      "grounding_ran": true
+    }
+  }
+]

@@ -1,0 +1,18 @@
+# 비밀값: 키는 환경변수로만
+.env
+.env.*
+*.key
+# 로컬 환경
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# 뉴스 기사 본문은 저작권 때문에 공개 저장소에 올리지 않는다 (DECISIONS D-22)
+data/inputs/in09_news_gemini.json
+data/inputs/in10_news_tax.json
+data/raw/s09.json
+data/raw/s10.json
+data/scripts/s09.json
+data/scripts/s10.json
+reports/eval_run.log
+reports/llm_cache/

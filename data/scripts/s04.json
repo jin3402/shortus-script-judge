@@ -1,0 +1,47 @@
+{
+ "script_id": "s04",
+ "title": "",
+ "source_text": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다. 외출할 때 따뜻하게 입으세요.",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "bad_short",
+  "intent": "나쁜 입력(두 문장뿐)",
+  "requested_target_sec": 35,
+  "narration_sec": 13.57,
+  "shortus_estimated_duration_sec": 16.6,
+  "shortus_section_sec": [
+   5.5,
+   5.4,
+   5.7
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "내일부터 서울 아침, 따뜻한 옷을 챙겨야 할 이유가 있어요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "내일부터 서울 아침 기온이 영하 10도까지 떨어집니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "외출할 때는 떨어지는 아침 기온에 맞춰 따뜻하게 입으세요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "script_id": "s06",
+ "title": "",
+ "source_text": "오늘의 소식 정리\n\n첫 번째, 다음 달부터 일부 시내버스 노선의 배차 간격이 평일 출퇴근 시간에 10분에서 7분으로 줄어듭니다.\n두 번째, 한 연구팀이 고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다.\n세 번째, 이번 주말 남부 지방에는 최대 80mm의 비가 예보돼 있습니다.\n네 번째, 한 프로야구 구단이 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다.\n다섯 번째, 겨울철 실내 습도는 40~60%를 유지하는 것이 호흡기 건강에 좋다고 전문가들은 조언합니다.",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "bad_multitopic",
+  "intent": "나쁜 입력(주제 5개 뒤섞임)",
+  "requested_target_sec": 35,
+  "narration_sec": 48.29,
+  "shortus_estimated_duration_sec": 59.7,
+  "shortus_section_sec": [
+   6.2,
+   16.8,
+   19.6,
+   11.5,
+   5.7
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "오늘 꼭 알아야 할 핵심 뉴스 다섯 가지를 빠르게 정리해 드립니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "다음 달부터 일부 시내버스 노선의 평일 출퇴근 시간 배차 간격이 10분에서 7분으로 줄어듭니다. 또한 이번 주말 남부 지방에는 최대 80밀리미터의 비가 예보되어 있습니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "한 프로야구 구단은 새 외국인 투수와 1년 총액 100만 달러에 계약했다고 밝혔습니다. 한 연구팀은 고양이가 주인의 목소리를 낯선 사람 목소리와 구별해 더 자주 귀를 돌린다는 실험 결과를 발표했습니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "stat"
+  },
+  {
+   "index": 3,
+   "narration": "겨울철 호흡기 건강을 위해서는 실내 습도를 40에서 60퍼센트 사이로 유지하는 것이 좋다고 전문가들은 조언합니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "quote"
+  },
+  {
+   "index": 4,
+   "narration": "오늘 소식이 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "cta"
+  }
+ ]
+}

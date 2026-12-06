@@ -1,0 +1,56 @@
+{
+ "script_id": "s07",
+ "title": "",
+ "source_text": "겨울철 자동차 배터리 방전 막는 법\n\n기온이 영하로 떨어지면 배터리 성능이 크게 떨어진다. 배터리 업계에서는 영하 10도에서 배터리 용량이 상온 대비 약 30~40% 줄어든다고 설명한다.\n첫째, 2주 이상 차를 세워 둘 거라면 일주일에 한 번은 20분 이상 시동을 걸어 충전해 준다.\n둘째, 시동을 끄기 전에 블랙박스 상시 녹화, 열선 시트, 히터를 먼저 꺼서 다음 시동 때 부담을 줄인다.\n셋째, 배터리를 교체한 지 3년이 넘었다면 정비소에서 전압을 점검받는다. 시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 한다.\n마지막으로, 실내 주차가 어렵다면 차량용 배터리 커버를 씌우는 것만으로도 방전 위험을 줄일 수 있다.",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "howto",
+  "intent": "정상 입력(생활 정보, 방법 4가지)",
+  "requested_target_sec": 35,
+  "narration_sec": 19.57,
+  "shortus_estimated_duration_sec": 22.8,
+  "shortus_section_sec": [
+   5.4,
+   5.4,
+   6.2,
+   5.8
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "겨울에 2주 이상 세워 둘 차는 배터리 관리가 필요해요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "일주일에 한 번은 20분 이상 시동을 걸어 충전해야 하죠.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "시동을 끄기 전 블랙박스 상시 녹화와 열선 시트, 히터부터 끕니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 3,
+   "narration": "시동을 켜지 않은 상태에서 12.4V 아래면 교체를 고려해야 해요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  }
+ ]
+}

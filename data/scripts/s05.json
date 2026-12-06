@@ -1,0 +1,56 @@
+{
+ "script_id": "s05",
+ "title": "",
+ "source_text": "2026년 3분기 국내 온라인 쇼핑 동향\n3분기 온라인 쇼핑 거래액은 62조 4,180억 원으로 전년 동기 대비 7.8% 증가했다. 모바일 거래액은 47조 9,870억 원으로 전체의 76.9%를 차지했다. 상품군별로는 음식서비스가 8조 1,240억 원(+11.2%), 음·식료품이 7조 6,520억 원(+9.4%), 가전·전자·통신기기가 6조 2,330억 원(+3.1%), 의복이 5조 1,090억 원(-2.3%), 화장품이 3조 4,870억 원(+5.6%), 여행 및 교통서비스가 5조 8,410억 원(+14.7%)이었다. 9월 한 달 거래액은 21조 3,560억 원으로 전월 대비 1.9% 늘었고, 해외 직접 구매액은 1조 6,230억 원으로 전년 동기 대비 18.4% 늘었다. 중국으로부터의 직구 비중은 61.2%, 미국은 18.7%, 일본은 6.9%였다.",
+ "target_min_sec": 30.0,
+ "target_max_sec": 45.0,
+ "meta": {
+  "source": "shortus",
+  "input_type": "bad_numbers",
+  "intent": "나쁜 입력(숫자 나열 통계)",
+  "requested_target_sec": 35,
+  "narration_sec": 20.57,
+  "shortus_estimated_duration_sec": 24.2,
+  "shortus_section_sec": [
+   5.2,
+   6.6,
+   6.0,
+   6.4
+  ],
+  "shortus_ungrounded": []
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "narration": "온라인 쇼핑 속 음식 주문과 옷 구매, 흐름이 같지 않아요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "hook"
+  },
+  {
+   "index": 1,
+   "narration": "2026년 3분기 온라인 쇼핑 거래액은 전년 동기 대비 7.8% 늘었습니다.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 2,
+   "narration": "음식서비스는 늘었지만, 의복 거래액은 전년 동기 대비 줄었죠.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  },
+  {
+   "index": 3,
+   "narration": "모바일 거래액은 전체 온라인 쇼핑 거래액의 대부분을 차지했어요.",
+   "caption": "",
+   "visual": "",
+   "duration_sec": null,
+   "role": "point"
+  }
+ ]
+}
